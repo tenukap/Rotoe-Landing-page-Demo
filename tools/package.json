@@ -1,0 +1,14 @@
+{
+  "name": "rotore-map-tools",
+  "private": true,
+  "type": "module",
+  "description": "Rebuilds the Sri Lanka map in index.html from tools/template.html",
+  "scripts": {
+    "build": "node map.mjs && python3 assemble.py"
+  },
+  "dependencies": {
+    "@highcharts/map-collection": "^2.3.0",
+    "d3-geo": "^3.1.1",
+    "topojson-client": "^3.1.0"
+  }
+}
